@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pagina1</title>
+    <style type="text/css">
+        .container1 {
+            display: flex;
+            width: 100%;
+            height: 250vh;
+            
+            flex-wrap: wrap;
+            align-content: flex-start;
+        }
+
+        .cabecalho {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+            height: 12vh;
+            background: black;
+          
+            margin: 2vh;
+        }
+
+        /* --- Estilos para a Div Principal (Banner) --- */
+        /* --- Estilos para a Div Principal (Banner) --- */
+.principal {
+            display: flex;
+            flex-direction: column; 
+            align-items: center; 
+            justify-content: space-between; 
+            height: 60vh;
+            background: black;
+            width:100%;
+            
+            /* CORREÇÃO DA IMAGEM: Define como fundo para ficar atrás do texto */
+            background-image: url('img/promocao.png'); 
+            background-size: cover; 
+            background-position: center; 
+            background-repeat: no-repeat;
+            
+           margin: 2vh;
+            background-color: rgba(0, 0, 0, 0.4);
+        }
+        
+        .texto {
+            display: flex;
+            /* Centraliza horizontalmente e verticalmente o conteúdo (h1) */
+            justify-content: center; 
+            align-items: center; 
+            
+            width: 100%;
+            /* Ocupa a maior parte da altura para centralizar o texto no meio */
+            height: 100%; 
+            color: white; /* Cor do texto */
+        }
+
+        .texto h1 {
+            color: white;
+            font-size: 4vh; 
+            text-align: center;
+            /* Ajuste o tamanho da fonte conforme o desejado */
+        }
+
+        /* --- Estilos para os Botões --- */
+        .botoes {
+            display: flex;
+            /* Alinha o grupo de botões à esquerda do container principal */
+            align-self: flex-start; 
+            /* Espaçamento da margem esquerda e inferior */
+            padding-left: 5vh; 
+            padding-bottom: 5vh; 
+        }
+
+        .botao-saiba-mais, .botao-compre {
+            padding: 1.5vh 3vh;
+            border: none;
+            cursor: pointer;
+            margin-right: 1.5vh;
+            font-weight: bold;
+            font-size: 1.8vh;
+            /* Garante que os botões fiquem acima de qualquer fundo */
+            z-index: 10; 
+        }
+
+        .botao-saiba-mais {
+            background: #D9D9D9 ;
+            color: black;
+            border: 1% ;
+        }
+
+        .botao-compre {
+            background: #D9D9D9;
+            color: black;
+            border: 1%;
+        }
+
+        p{
+        font-family: "Jomhuria", serif;
+        font-weight: 200000;
+        font-style: bold;
+        }
+
+        
+        /* --- Estilos do Cabeçalho (Não alterados) --- */
+        .grupo-esquerda, .grupo-direita {
+            display: flex;
+            align-items: center;
+        }
+
+        .traços {
+            width: 70px;  
+            height: 8vh;
+            background: red;
+            margin: 2vh;
+        }
+
+        .quadrado1 {
+            width: 150px;  
+            height: 8vh;
+            background: red;
+            margin: 2vh;
+        }
+
+        .logo {
+            width: 80px;  
+            height: 8vh;
+            background: red;
+            margin: 2vh;
+        }
+
+        .logoe {
+            width: 120px;  
+            height: 8vh;
+            color: white;
+            margin: 2vh;
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .algo {
+            width: 300px;
+            height: 8vh;
+            background: red;
+            margin: 2vh;
+            align-items: flex-end;
+        }
+       .destaque { width: 20%;
+            height: 6vh;
+            background:#D9D9D9;
+            padding: 0 2vh;
+            
+          }
+          .produto3 {width: 24.2%;  
+            height: 30vh;
+            background:#F7EBC4;
+            margin: 2vh;
+
+          }
+           .produto4 {width: 24.2%;  
+            height: 30vh;
+            background:#F7EBC4;
+            margin left: 2vh;
+            margin-top: 2vh;
+        }
+
+          .produto1 {width: 24.2%;  
+            height: 30vh;
+            background:#F7EBC4;
+             align-content: center;
+             margin-top: 2vh;
+          }
+
+         .quadrado-produtos {
+    position: relative;            /* permite o preço ficar sobreposto */
+    display: flex;
+    justify-content: center;       /* centraliza horizontal */
+    align-items: center;           /* centraliza vertical */
+    width: 90%;
+    height: 25vh;
+    background: white;
+    margin: 2vh;
+    overflow: hidden;              /* impede imagem de vazar */
+}
+
+.quadrado-produtos img {
+    max-width: 90%;
+    max-height: 90%;
+    object-fit: contain;           /* mantém proporção e centraliza */
+}
+
+
+.preço {
+  display: flex;
+    justify-content: center;   /* centraliza horizontal */
+    align-items: center;       /* centraliza vertical */
+    position: absolute;            /* coloca o preço por cima */
+    top: 0;
+    right: 0;
+    width: 30%;
+    height: 4vh;
+    background: #D9D9D9;
+    z-index: 10;
+    margin: 0 auto;   /* força a ir pro centro */
+    align-items: center;                   /* garante que fica acima da imagem */
+}
+
+          .produto2 {width: 24.2%;  
+            height: 30vh;
+            background:#F7EBC4;
+            margin-top: 2vh;
+            
+            margin-left: 2vh;
+
+           
+          }
+
+          .legenda3 {width: 24.2%;  
+            height: 10vh;
+            background:#F7EBC4;
+            margin: 2vh;
+          }
+           .legenda4 {width: 24.2%;  
+            height: 10vh;
+            background:#F7EBC4;
+            margin left: 2vh;
+            margin-top: 2vh;
+        }
+
+          .legenda1 {width: 24.2%;  
+            height: 10vh;
+            background:#F7EBC4;
+             
+             margin-top: 2vh;
+          }
+          .legenda2 {width: 24.2%;  
+            height: 10vh;
+            background:#F7EBC4;
+            margin-top: 2vh;
+            
+            margin-left: 2vh;
+
+           
+          }
+           .produtos {width: 100%; 
+           display: flex; 
+            height: 46vh;
+            
+            margin: 2vh;
+            flex-wrap: wrap;
+            align-content: flex-start;
+        }
+          .cabecalho1{
+            width: 100%;
+            height: 10vh;
+            background: 
+            padding: 0 2vh;
+            margin: 2vh;
+            align-content: flex-start;
+          }
+           .cabecalho2{
+            width: 100%;
+            height: 10vh;
+            background: 
+            padding: 0 2vh;
+            margin-top: 10vh;
+            align-content: flex-start;
+          }
+          .nome {
+            display: flex;
+             justify-content: center;   /* centraliza horizontal */
+    align-items: center;       /* centraliza vertical */
+    position: absolute;
+    bottom: 0;           /* fica grudado na parte inferior */
+    left: 50%;           /* joga pra metade */
+    transform: translateX(-50%); /* centraliza certinho */
+    width: 70%;
+    height: 4vh;
+    background: #D9D9D9;
+    z-index: 999;        /* garante que fica por cima da imagem */
+}
+.texto{
+    font-size: 3vh;
+letter-spacing: 0.3vh;
+color: black; /* dá um charme */
+
+}
+
+    </style>
+</head>-*
+<body>
+    <div class="container1">
+        <div class="cabecalho">
+            <div class="grupo-esquerda">
+                <div class="traços"></div>
+                <div class="quadrado1"></div>
+                <div class="logo"></div>
+                <div class="logoe">
+                    <h1>Skinlab</h1>
+                </div>
+            </div>
+
+            <div class="grupo-direita">
+                <div class="algo"></div>
+                <div class="logo"></div>
+                <div class="logo"></div>
+            </div>
+        </div>
+
+       <div class="principal">
+            <div class="texto">
+                <h1>PROMOÇAO DE VERAO ATÉ 75% OFF</h1>
+            </div>
+            
+            <div class="botoes">
+                <button class="botao-saiba-mais"><p>SAIBA MAIS</p></button>
+                <button class="botao-compre"><p>COMPRE</p></button>
+            </div>
+        </div>
+        <div class="cabecalho1">
+                <div class="destaque">
+                   <h1 class="texto">Produtos em destaques</h1>
+                </div>
+        </div>
+        <div class="produtos">
+             <div class="produto1">
+                 <div class="quadrado-produtos">
+                    <img src="img/shampo.png" width="auto" height="auto">
+                     <div class="preço">
+                         <h1>R$25,99</h1>
+                     </div>
+                     <div class="nome"><h2>Shampoo liso dos sonhos</h2></div>
+                 </div>
+             </div>
+             <div class="produto3">
+                   <div class="quadrado-produtos">
+                    <img src="img/mix.png" width="auto" height="auto">
+                     <div class="preço"><h2>R$69,99</h2></div>
+<div class="nome">
+    <h2>Mix-03</h2>
+</div>
+                 </div>
+             </div>
+            <div class= "produto4">
+                  <div class="quadrado-produtos">
+                    <img src="img/protetor.png" width="auto" height="auto">
+                     <div class="preço"><h1>R$49,99</h1></div>
+<div class="nome">
+    <h2>Protetor solar Todo Santo Dia clareador</h2>
+</div>
+                 </div>
+            </div>
+            <div class="produto2">
+                  <div class="quadrado-produtos">
+                    <img src="img/claming.png" width="auto" height="auto">
+                     <div class="preço"><h1>R$79,99</h1></div>
+                     <div class="nome">
+                         <h1>Calming Cream Corporal</h1>
+                     </div>
+                 </div>
+            </div>
+
+             <div class="legenda1">
+                <h2> <p>O Shampoo Liso dos Sonhos da Elseve limpa e fortalece os fios, controla o frizz e garante efeito liso, alinhado e com brilho por até 1 semana.</p></h2>
+             </div>
+             <div class="legenda3">
+                <h2><p>O MIX-03 da Principia é um sérum que hidrata, suaviza linhas finas e melhora a textura da pele.Ajuda a reduzir vermelhidão e irritações, deixando a pele mais saudável.</p></h2>
+             </div>
+            <div class= "legenda4">
+               <h2> <p>O Protetor Solar Todo Santo Dia da Anasol protege contra UVA/UVB, controla a oleosidade e tem ação clareadora com niacinamida</p></h2>
+            </div>
+            <div class="legenda2">
+               <h2> <p>O Calming Cream Corporal da Creamy hidrata por 24h, acalma irritações e deixa a pele macia e saudável.</p></h2>
+            </div>
+            <div class="cabecalho2"> 
+                <div class="destaque">
+                   <h1> <div class="texto">Recomendados do dia</div></h1>
+                </div>
+       </div>
+       <div class="produto1">
+           <div class="quadrado-produtos">
+                    <img src="img/base.png" width="auto" height="auto"> <div class="preço">
+                        <h1>R$64,99</h1>
+                    </div> 
+                    <div class="nome">
+    <h2>Base BT Skin F50</h2>
+</div>
+                 </div>
+       </div>
+             <div class="produto3">
+                   <div class="quadrado-produtos">
+                    <img src="img/make.png" width="auto" height="auto"> <div class="preço">
+                        <h1>R$39,99</h1>
+                    </div>
+                      <div class="nome">
+    <h2>Make 3 em 1 SOS Acne</h2>
+</div>
+                 </div>
+             </div>
+            <div class= "produto4">
+                <div class="quadrado-produtos">
+                   <img src="img/mascara.png" width="auto" height="auto"> <div class="preço">
+                       <h1>R$35,99</h1>
+                   </div> 
+                    <div class="nome">
+    <h2>Máscara Xapadinha</h2>
+</div>
+                 </div>
+                
+            </div>
+            <div class="produto2">
+                <div class="quadrado-produtos">
+                    <img src="img/bastão.png" width="auto" height="auto">
+                    <div class="preço">
+                        <h1>R$75,99</h1>
+
+                    </div> 
+                     <div class="nome">
+    <h2>Bastão Antiatrito</h2>
+</div>
+                 </div>
+            </div>
+
+             <div class="legenda1">
+                 <h2>A Base BT Skin da Bruna Tavares tem alta cobertura, acabamento natural e fórmula vegana com ativos de cuidado.</h2>
+             </div>
+             <div class="legenda3">
+                <h2> A Make 3 em 1 Needs SOS Acne é um stick multifuncional que serve como batom, blush e sombra, com ativos que cuidam da pele acneica.,/
+             </div>
+            <div class= "legenda4">
+                <h2>A Máscara Xapadinha da Lola é um tratamento antifrizz que deixa os fios mais alinhados, macios e brilhantes.</h2>
+            </div>
+            <div class="legenda2">
+                <h2>O Bastão Antiatrito da Sallve é um stick que previne assaduras, hidrata e protege a pele contra o atrito.</h2>
+            </div>
+        </div>
+         
+        
+    </div>
+</body>
+</html>
